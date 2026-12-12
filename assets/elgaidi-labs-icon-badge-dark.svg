@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" fill="none">
+  <rect width="512" height="512" fill="#0B0F17"/>
+  <g transform="translate(102.40, 102.40) scale(0.843956)">
+    <!-- Studio L-Bracket (330x330 frame, stroke 40) -->
+    <path d="M0 34H40V324H330V364H0V34Z" fill="#FFFFFF"/>
+    <!-- Core Venture Tiles (121x121, rx 14, gap 26 from bracket, gap 22 between tiles) -->
+    <rect x="66" y="34" width="121" height="121" rx="14" fill="#FFFFFF"/>
+    <rect x="66" y="177" width="121" height="121" rx="14" fill="#FFFFFF"/>
+    <rect x="209" y="177" width="121" height="121" rx="14" fill="#FFFFFF"/>
+    <!-- Launching Venture Tile (130x130, rx 15, offset +34 up & right) -->
+    <rect x="234" y="0" width="130" height="130" rx="15" fill="#10B981"/>
+  </g>
+</svg>
