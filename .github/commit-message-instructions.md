@@ -8,7 +8,8 @@ Generate commit messages following the Elgaidi Labs org-wide Conventional Commit
 - Keep the subject line at or under 72 characters.
 - Never end the subject line with a period (`.`).
 - Never include AI attribution lines or footers anywhere in the message (`Co-Authored-By:`, `Assisted-By:`, `Generated-By:` naming an AI model or vendor, `Claude-Session:`, or `Generated with ...`).
-- Leave the body empty unless extra context is needed; if included, separate it from the subject with one blank line and explain why concisely.
+- For trivial, single-concern obvious changes (e.g., typo, single-line tweak, or test fixture update), keep the message to the subject line only.
+- For multi-part, behavioral, security, money, schema, or infrastructure changes, add one blank line after the subject followed by concise `- ` bullets proportional to the distinct changes made (no artificial cap — add as many bullets as needed for large changes, without padding). Each bullet should explain what changed at a component/behavioral level and why, not restate a raw file list.
 - If the repository requires trailers for gated docs (such as `Task-Exempt: <doc path>: <reason>`), include them in the final trailer block with a non-empty reason (one line per gated doc).
 
 ## Good examples
@@ -16,6 +17,14 @@ Generate commit messages following the Elgaidi Labs org-wide Conventional Commit
 - `test(scripts): add unit tests for deny-unsafe-git rules`
 - `fix(mobile): tighten order status polling retry backoff`
 - `chore(vscode): sync org Conventional Commits instructions`
+
+```text
+feat(git-hook): enforce Conventional Commits and sync org instructions
+
+- Require `<type>(<scope>): <summary>` in commit-msg-check across ventures
+- Emit `.github/commit-message-instructions.md` from agent-kit compiler
+- Align SETUP.md and working-tree docs with the org-wide standard
+```
 
 ## Bad examples
 
